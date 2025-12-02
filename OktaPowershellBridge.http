@@ -1,0 +1,6 @@
+@OktaPowershellBridge_HostAddress = http://localhost:5195
+
+GET {{OktaPowershellBridge_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
